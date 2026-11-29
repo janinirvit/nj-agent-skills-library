@@ -1,0 +1,28 @@
+id: hello-world-ascii
+
+name: Hello World ASCII
+
+version: 1.0.0
+
+status: approved
+
+owner: AI Platform Team
+
+description: Generates ASCII art for supplied text.
+
+tags:
+  - ascii
+  - demo
+  - poc
+
+inputs:
+  - text
+
+outputs:
+  - ascii art
+
+repository: >
+  https://github.com/janinirvit/agent-skills-library
+
+documentation: >
+  https://janinirvit.github.io/agent-skills-library
