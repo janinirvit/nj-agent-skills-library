@@ -3,6 +3,7 @@
 ## Purpose
 
 Converts input text into simple ASCII representation.
+Multiple fonts support
 
 ## Version
 
